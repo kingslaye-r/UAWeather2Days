@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">UA Weather 2 Days</string>
+    <string name="city_hint">Оберіть обласний центр</string>
+    <string name="btn_fetch">Отримати прогноз</string>
+    <string name="menu_about">Про автора</string>
+    <string name="author_title">Про автора</string>
+    <string name="author_body">Анатолій Мазко КНТ-512</string>
+</resources>
